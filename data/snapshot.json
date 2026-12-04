@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-04T08:13:59Z",
-  "updated_at_local": "04 Dec 2026, 08:13",
+  "updated_at": "2026-12-04T17:01:25Z",
+  "updated_at_local": "04 Dec 2026, 17:01",
   "stock": {
     "ticker": "TKE.DE",
     "currency": "EUR",
@@ -1204,8 +1204,8 @@
       "days_to_preorder": -162,
       "days_to_launch": -15,
       "above_avg_pct": 0.73,
-      "bearish_signals": 0,
-      "bullish_signals": 4
+      "bearish_signals": 1,
+      "bullish_signals": 3
     }
   },
   "events": [
@@ -1594,14 +1594,6 @@
       "sentiment": "neutral"
     },
     {
-      "headline": "GTA 6 PC \"commercial release\" mentioned by Take-Two as it justifies taking down over 7,000 unofficial projects trying to beat Rockstar to the punch - GamesRadar+",
-      "date": "Wed, 02 Dec 2026 13:03:20 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNZlBOY3k5bnFpdnRwcThUajVCNHI3NFBiQk84b2RzdTdHVGVQQ1FoODREeVNvUERvaXVMX0dsWUMxSUw1ZURuOUZyNkxEMVZ6Nlo4VXZmdkQzcDE4b3dxVVFSTFhQYVlHV3IyMjhaSkVFTG5sQkhZbmY0a3hLQjB1bFdxeHlXby1oWmNITVFmVEhoYlRfR1EySkN0UXlKbUNreGFIOXB0aUZYMk90OTZVY1d6Q2dGeHc1YWFSQllGTlNSWGpqVWdPVG1XbnIyWmp0TmtZNmY0MTNiLXFfMDdBRHdZYVBYU0xFVS1aRG9hOTZRMWhOb3JjQXZJajlWRU5ZeUpZSnNrd0xsdzBIX0dCNFJ5eGRfd3U5RUVpbTZBNGF4UQ?oc=5",
-      "source": "Google News",
-      "importance": 10,
-      "sentiment": "bullish"
-    },
-    {
       "headline": "Take-Two confirms GTA VI leak, says game development unaffected - Reuters",
       "date": "Tue, 20 Sep 2022 07:00:00 GMT",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQN2pXXzJmNEJrZldpQkFYeEI4U3NCUGZvVkhjcVFlcVo1NV92QVhDcnhrWThqQzcybnJFQmp4cGF6bFZSb2F1V2RSVVlxaVZLN2p1RUJJMjI4XzYzRkxhcXA0LXNPUEFuQlh2a2xGMHpZZXNDQ3VZWUhiYXdYdVgwUXRaRXVJMEM4ME9uSlBhcGtHdEFTTS16bWRScnA4NE04a0JwQ3RRUExWZXpwYTVuT1Y3SDU?oc=5",
@@ -1646,6 +1638,14 @@
       "date": "Tue, 01 Dec 2026 11:59:53 +0000",
       "url": "https://finance.yahoo.com/markets/stocks/articles/two-gets-double-analyst-upgrade-115953006.html?.tsrc=rss",
       "source": "Yahoo Finance",
+      "importance": 10,
+      "sentiment": "bullish"
+    },
+    {
+      "headline": "Take-Two stock jumps on \"GTA IV\" release date - Reuters",
+      "date": "Thu, 24 Jan 2008 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbk5ubmhVcG9ISngwNjZQd3gxeEZSRC1icUU5SWsyTFdLWi1CVF9tRkNVUnF6RU9fUFlSMkFwMzVxdkVreEhqRzUtREt1YnZmSEg4Y05GSlY5YlpKdS1MUHBDM1UyZVBRWXRCWWJQQy1TbkpwT0xOTnlIRnVJRUtfYWpzTEdhQnlDRmpFaUtlX21zbVpadENMQXl2b1FKMndxZlJz?oc=5",
+      "source": "Reuters",
       "importance": 10,
       "sentiment": "bullish"
     }
@@ -1717,82 +1717,82 @@
       "source": "yfinance",
       "status": "error",
       "error": "No module named 'sklearn'",
-      "elapsed_sec": 1.44,
+      "elapsed_sec": 1.63,
       "category": "stock",
-      "last_fetched": "2026-12-04T08:13:57Z"
+      "last_fetched": "2026-12-04T17:01:23Z"
     },
     "feeds": [
       {
         "label": "Yahoo Finance",
         "status": "ok",
         "items_raw": 17,
-        "elapsed_sec": 0.19,
+        "elapsed_sec": 0.35,
         "category": "financial",
-        "last_fetched": "2026-12-04T08:13:59Z"
+        "last_fetched": "2026-12-04T17:01:25Z"
       },
       {
         "label": "Reuters",
         "status": "ok",
         "items_raw": 100,
-        "elapsed_sec": 0.46,
+        "elapsed_sec": 0.65,
         "category": "financial",
-        "last_fetched": "2026-12-04T08:13:59Z"
+        "last_fetched": "2026-12-04T17:01:25Z"
       },
       {
         "label": "Google News",
-        "status": "ok",
-        "items_raw": 100,
-        "elapsed_sec": 0.44,
+        "status": "empty",
+        "items_raw": 0,
+        "elapsed_sec": 0.4,
         "category": "aggregator",
-        "last_fetched": "2026-12-04T08:13:59Z"
+        "last_fetched": "2026-12-04T17:01:25Z"
       },
       {
         "label": "PlayStation Blog",
         "status": "ok",
         "items_raw": 10,
-        "elapsed_sec": 0.52,
+        "elapsed_sec": 0.09,
         "category": "platform",
-        "last_fetched": "2026-12-04T08:13:59Z"
+        "last_fetched": "2026-12-04T17:01:25Z"
       },
       {
         "label": "Xbox Wire",
         "status": "ok",
         "items_raw": 10,
-        "elapsed_sec": 0.11,
+        "elapsed_sec": 0.2,
         "category": "platform",
-        "last_fetched": "2026-12-04T08:13:59Z"
+        "last_fetched": "2026-12-04T17:01:25Z"
       },
       {
         "label": "IGN",
         "status": "ok",
         "items_raw": 20,
-        "elapsed_sec": 0.5,
+        "elapsed_sec": 0.22,
         "category": "gaming",
-        "last_fetched": "2026-12-04T08:13:59Z"
+        "last_fetched": "2026-12-04T17:01:25Z"
       },
       {
         "label": "GamesRadar",
         "status": "ok",
         "items_raw": 50,
-        "elapsed_sec": 0.15,
+        "elapsed_sec": 0.11,
         "category": "gaming",
-        "last_fetched": "2026-12-04T08:13:59Z"
+        "last_fetched": "2026-12-04T17:01:25Z"
       },
       {
         "label": "r/GTA6",
         "status": "empty",
         "items_raw": 0,
-        "elapsed_sec": 0.12,
+        "elapsed_sec": 0.1,
         "category": "community",
-        "last_fetched": "2026-12-04T08:13:59Z"
+        "last_fetched": "2026-12-04T17:01:25Z"
       }
     ],
     "summary": {
       "events_detected_total": 9,
       "fresh_this_run": 0,
       "news_items": 12,
-      "archive_count": 164,
-      "last_run_utc": "2026-12-04T08:13:57Z"
+      "archive_count": 165,
+      "last_run_utc": "2026-12-04T17:01:23Z"
     }
   },
   "alerts": [
