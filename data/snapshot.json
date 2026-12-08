@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-08T11:34:54Z",
-  "updated_at_local": "08 Dec 2026, 11:34",
+  "updated_at": "2026-12-08T22:38:15Z",
+  "updated_at_local": "08 Dec 2026, 22:38",
   "stock": {
     "ticker": "TKE.DE",
     "currency": "EUR",
@@ -1204,7 +1204,7 @@
       "days_to_preorder": -166,
       "days_to_launch": -19,
       "above_avg_pct": 0.73,
-      "bearish_signals": 0,
+      "bearish_signals": 1,
       "bullish_signals": 3
     }
   },
@@ -1594,6 +1594,14 @@
       "sentiment": "neutral"
     },
     {
+      "headline": "Take-Two confirms GTA VI leak, says game development unaffected - Reuters",
+      "date": "Tue, 20 Sep 2022 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQN2pXXzJmNEJrZldpQkFYeEI4U3NCUGZvVkhjcVFlcVo1NV92QVhDcnhrWThqQzcybnJFQmp4cGF6bFZSb2F1V2RSVVlxaVZLN2p1RUJJMjI4XzYzRkxhcXA0LXNPUEFuQlh2a2xGMHpZZXNDQ3VZWUhiYXdYdVgwUXRaRXVJMEM4ME9uSlBhcGtHdEFTTS16bWRScnA4NE04a0JwQ3RRUExWZXpwYTVuT1Y3SDU?oc=5",
+      "source": "Reuters",
+      "importance": 10,
+      "sentiment": "bearish"
+    },
+    {
       "headline": "'Grand Theft Auto' maker Take-Two to let go 5% of staff, scrap some projects - Reuters",
       "date": "Tue, 16 Apr 2024 07:00:00 GMT",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaGltdV85OGpseXBvLVptYmdvZlZZN2xYMGN3SkxSN21QNHVDOE8zMVJ1RDU5SUJDWFh1MjdXamhpTTVMZ0ZnQmc1Zkg0MXhFTEJ3andreWpDWG52LXJpSkhNWUZpVk1UVHRSeHh4T2VqbkxtWVJQdlJwMTlvaDRSRU02WGZuM2lsTllPUWNUcE0?oc=5",
@@ -1606,22 +1614,6 @@
       "date": "Tue, 05 Dec 2023 08:00:00 GMT",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcHZ4VTRvVFB3cG1ybVN0VzI3WXFfM2dCT2duaWh6bmpoWHZtX3hjOS1CV2dUUlVXbFF3MUJVa2dDeTVINTRzSEZBODhVcV9IOF9uMDJDQXBzcWJCdk01elJxb0tQVXpBSkx1bXBZNk1Cd25Jb2Rsd3RiTS1PaXZnQUdhZURwUXAwNGJ4Umh1YUp6RTFYYVZMeGllSk5rQlEtSEpHNGt1YVVZMmRRRzR2NGNB?oc=5",
       "source": "Reuters",
-      "importance": 10,
-      "sentiment": "bullish"
-    },
-    {
-      "headline": "Musk Says Tesla’s FSD Is “GTA IRL.” Take-Two Sells the Real Thing",
-      "date": "Tue, 01 Dec 2026 21:10:39 +0000",
-      "url": "https://www.tikr.com/blog/musk-says-teslas-fsd-is-gta-irl-take-two-just-shipped-the-real-thing?ref=yahoofinance&amp;tlnk=yf-261201-qjhg5834&amp;.tsrc=rss",
-      "source": "Yahoo Finance",
-      "importance": 10,
-      "sentiment": "neutral"
-    },
-    {
-      "headline": "Analysts Send Clear Message on TTWO Stock After GTA VI Launch",
-      "date": "Tue, 01 Dec 2026 16:04:28 +0000",
-      "url": "https://www.barchart.com/story/news/9081205/analysts-send-clear-message-on-ttwo-stock-after-gta-vi-launch?.tsrc=rss",
-      "source": "Yahoo Finance",
       "importance": 10,
       "sentiment": "bullish"
     },
@@ -1642,18 +1634,26 @@
       "sentiment": "bullish"
     },
     {
-      "headline": "Rockstar Games Announces Grand Theft Auto VI Now Available - Take-Two Interactive Software, Inc.",
-      "date": "Thu, 19 Nov 2026 15:12:14 GMT",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSEZCcExlbGs1ZThBcU5jc3NJMUozdG1RWXh4UVB1Z0tFSjNubFJEdW0wMmJxTWtkTHZCLTUybDBOejhOS0JDOExmaDhab2NvbWJ5dXh0UmVsT1ZkRlRYUllnR3RNckpReWRIZ2ZtQ2ViQkpCNXJ4dFVxY0xfdWFBbjNHRUxobW9oNVZnT3RTNWVpYTQtY2xn?oc=5",
-      "source": "Google News",
+      "headline": "'GTA VI' publisher Take-Two jumps as gamers relish blockbuster release - Reuters",
+      "date": "Thu, 19 Nov 2026 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTms1VVZUOTUyUjBnS3VLVjFBZU5SeW1UWDZNRDJqY2w1N3dlT2Z6OEU2MDNIdGRaMG9XRzZMZVZZWDhERVRWbVpSVnkxZFVtUU9wVmxhVTl4akNIN2p6d0JWSHJ1RzlpNnljZkFXTjBySlRHMVNaRXMtbDM5eFctekpJay03M1ZJM0JzdkpfTml3MWJOcVh6YnBvaVk3QTYyS2Rha2cxYUtpWF9TWjdr?oc=5",
+      "source": "Reuters",
+      "importance": 10,
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Take-Two's Rockstar Games says 'GTA VI' pre-orders to begin on June 25 - Reuters",
+      "date": "Thu, 18 Jun 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaVh3OUpTZ0I0TEM3b3JQaEFFNkdOdTFzN0R1UEVOYnRUeVJaRDByNHhoV0doWWc4U0Q1N3VKeUUwUGpVU1BscUJHZGd3SE9VSTdrNEw1QXZYbmVhQU5hMnNEWTk1SzBoS2wzMmF0QTcxTTZ1OUgyOVFZVWNlVTcyNnVfcDV1VEk4azZwWEpaVnNoTmxTcVV4X2RXSURJMlVKeDZwcnBiVlZwUQ?oc=5",
+      "source": "Reuters",
       "importance": 10,
       "sentiment": "neutral"
     }
   ],
   "sentiment": {
     "fan_excitement": 10,
-    "release_confidence": 9,
-    "short_term_risk": 6,
+    "release_confidence": 8,
+    "short_term_risk": 7,
     "long_term_upside": 9
   },
   "game_metrics": {
@@ -1717,66 +1717,66 @@
       "source": "yfinance",
       "status": "error",
       "error": "No module named 'sklearn'",
-      "elapsed_sec": 1.29,
+      "elapsed_sec": 1.05,
       "category": "stock",
-      "last_fetched": "2026-12-08T11:34:52Z"
+      "last_fetched": "2026-12-08T22:38:14Z"
     },
     "feeds": [
       {
         "label": "Yahoo Finance",
         "status": "ok",
-        "items_raw": 17,
-        "elapsed_sec": 0.15,
+        "items_raw": 16,
+        "elapsed_sec": 0.18,
         "category": "financial",
-        "last_fetched": "2026-12-08T11:34:53Z"
+        "last_fetched": "2026-12-08T22:38:15Z"
       },
       {
         "label": "Reuters",
         "status": "ok",
         "items_raw": 100,
-        "elapsed_sec": 0.5,
+        "elapsed_sec": 0.63,
         "category": "financial",
-        "last_fetched": "2026-12-08T11:34:53Z"
+        "last_fetched": "2026-12-08T22:38:15Z"
       },
       {
         "label": "Google News",
         "status": "ok",
         "items_raw": 100,
-        "elapsed_sec": 0.64,
+        "elapsed_sec": 0.73,
         "category": "aggregator",
-        "last_fetched": "2026-12-08T11:34:53Z"
+        "last_fetched": "2026-12-08T22:38:15Z"
       },
       {
         "label": "PlayStation Blog",
         "status": "ok",
         "items_raw": 10,
-        "elapsed_sec": 0.2,
+        "elapsed_sec": 0.36,
         "category": "platform",
-        "last_fetched": "2026-12-08T11:34:53Z"
+        "last_fetched": "2026-12-08T22:38:15Z"
       },
       {
         "label": "Xbox Wire",
         "status": "ok",
         "items_raw": 10,
-        "elapsed_sec": 0.13,
+        "elapsed_sec": 0.12,
         "category": "platform",
-        "last_fetched": "2026-12-08T11:34:53Z"
+        "last_fetched": "2026-12-08T22:38:15Z"
       },
       {
         "label": "IGN",
         "status": "empty",
         "items_raw": 0,
-        "elapsed_sec": 0.04,
+        "elapsed_sec": 0.05,
         "category": "gaming",
-        "last_fetched": "2026-12-08T11:34:53Z"
+        "last_fetched": "2026-12-08T22:38:15Z"
       },
       {
         "label": "GamesRadar",
         "status": "ok",
         "items_raw": 50,
-        "elapsed_sec": 0.12,
+        "elapsed_sec": 0.09,
         "category": "gaming",
-        "last_fetched": "2026-12-08T11:34:53Z"
+        "last_fetched": "2026-12-08T22:38:15Z"
       },
       {
         "label": "r/GTA6",
@@ -1784,7 +1784,7 @@
         "items_raw": 0,
         "elapsed_sec": 0.12,
         "category": "community",
-        "last_fetched": "2026-12-08T11:34:53Z"
+        "last_fetched": "2026-12-08T22:38:15Z"
       }
     ],
     "summary": {
@@ -1792,7 +1792,7 @@
       "fresh_this_run": 0,
       "news_items": 12,
       "archive_count": 169,
-      "last_run_utc": "2026-12-08T11:34:52Z"
+      "last_run_utc": "2026-12-08T22:38:14Z"
     }
   },
   "alerts": [
