@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-11T03:51:54Z",
-  "updated_at_local": "11 Dec 2026, 03:51",
+  "updated_at": "2026-12-11T20:24:07Z",
+  "updated_at_local": "11 Dec 2026, 20:24",
   "stock": {
     "ticker": "TKE.DE",
     "currency": "EUR",
@@ -1205,7 +1205,7 @@
       "days_to_launch": -22,
       "above_avg_pct": 0.73,
       "bearish_signals": 0,
-      "bullish_signals": 2
+      "bullish_signals": 3
     }
   },
   "events": [
@@ -1594,30 +1594,6 @@
       "sentiment": "neutral"
     },
     {
-      "headline": "If You Invested $1000 in Take-Two Interactive 10 Years Ago, This Is How Much You'd Have Now",
-      "date": "Wed, 09 Dec 2026 12:30:02 +0000",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/invested-1000-two-interactive-10-123002179.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "importance": 10,
-      "sentiment": "neutral"
-    },
-    {
-      "headline": "GTA VI’s Economics “Dwarf the Biggest Franchises That Hollywood Could Ever Produce.” So Where Does That Leave Disney?",
-      "date": "Wed, 09 Dec 2026 12:23:29 +0000",
-      "url": "https://www.tikr.com/blog/gta-vis-economics-dwarf-the-biggest-franchises-that-hollywood-could-ever-produce-so-where-does-that-leave-disney?ref=yahoofinance&amp;tlnk=yf-261209-g2c9r8pm&amp;.tsrc=rss",
-      "source": "Yahoo Finance",
-      "importance": 10,
-      "sentiment": "neutral"
-    },
-    {
-      "headline": "\"I always felt there was a lot of gameplay left on the table with Grand Theft Auto\" – The big GTA 6 interview: how Rockstar Games made a modern classic - Eurogamer.net",
-      "date": "Wed, 09 Dec 2026 12:02:10 GMT",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1hcXFPaVB6UUd6TlRrUXg5WTU5SlhsUFczU2lsYU1famhBM1NLUzVSNFd5Q20xU01Tcmd3OEVLVmlBRlM1cnpSdVEwQXV1N3ppSlpMT0hxdU54VXA5cnhIcWlPVkNvUUpNdFBIbEhjNF9KVFZUdkpoS0g2TQ?oc=5",
-      "source": "Google News",
-      "importance": 10,
-      "sentiment": "neutral"
-    },
-    {
       "headline": "Take-Two to unveil trailer for widely awaited 'GTA VI' next month - Reuters",
       "date": "Wed, 08 Nov 2023 08:00:00 GMT",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSEdHd0NqM1gwaENTcU40SUtIZ2pTSllybTVXUW5EY3FBTXJLZE1kTG9MZzdjcDd5MGVyeHdyeWJOR0c1Nm9adVFtb0E1S2xVeWk2X1VSbHI3QUNEVzhDTVNuamx3T0Fzbk1xS2ZVVUtlTDBSMFBFcnV1bzFtb1dhUUxJcml3ZHU1UEJOQnlsNHd6NG0yMWo1REZJYVVHeF9sYzRKczdjVWJoc0pIV3NvWWNuWkpMbU94?oc=5",
@@ -1626,35 +1602,59 @@
       "sentiment": "bullish"
     },
     {
-      "headline": "Take-Two confirms GTA VI leak, says game development unaffected - Reuters",
-      "date": "Tue, 20 Sep 2022 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQN2pXXzJmNEJrZldpQkFYeEI4U3NCUGZvVkhjcVFlcVo1NV92QVhDcnhrWThqQzcybnJFQmp4cGF6bFZSb2F1V2RSVVlxaVZLN2p1RUJJMjI4XzYzRkxhcXA0LXNPUEFuQlh2a2xGMHpZZXNDQ3VZWUhiYXdYdVgwUXRaRXVJMEM4ME9uSlBhcGtHdEFTTS16bWRScnA4NE04a0JwQ3RRUExWZXpwYTVuT1Y3SDU?oc=5",
-      "source": "Reuters",
-      "importance": 10,
-      "sentiment": "bearish"
-    },
-    {
-      "headline": "'Grand Theft Auto' maker Take-Two to let go 5% of staff, scrap some projects - Reuters",
-      "date": "Tue, 16 Apr 2024 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaGltdV85OGpseXBvLVptYmdvZlZZN2xYMGN3SkxSN21QNHVDOE8zMVJ1RDU5SUJDWFh1MjdXamhpTTVMZ0ZnQmc1Zkg0MXhFTEJ3andreWpDWG52LXJpSkhNWUZpVk1UVHRSeHh4T2VqbkxtWVJQdlJwMTlvaDRSRU02WGZuM2lsTllPUWNUcE0?oc=5",
-      "source": "Reuters",
-      "importance": 10,
-      "sentiment": "neutral"
-    },
-    {
       "headline": "Rockstar Games sets 'GTA VI' launch for 2025 in game's first trailer - Reuters",
       "date": "Tue, 05 Dec 2023 08:00:00 GMT",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcHZ4VTRvVFB3cG1ybVN0VzI3WXFfM2dCT2duaWh6bmpoWHZtX3hjOS1CV2dUUlVXbFF3MUJVa2dDeTVINTRzSEZBODhVcV9IOF9uMDJDQXBzcWJCdk01elJxb0tQVXpBSkx1bXBZNk1Cd25Jb2Rsd3RiTS1PaXZnQUdhZURwUXAwNGJ4Umh1YUp6RTFYYVZMeGllSk5rQlEtSEpHNGt1YVVZMmRRRzR2NGNB?oc=5",
       "source": "Reuters",
       "importance": 10,
       "sentiment": "bullish"
+    },
+    {
+      "headline": "Take-Two stock jumps on \"GTA IV\" release date - Reuters",
+      "date": "Thu, 24 Jan 2008 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbk5ubmhVcG9ISngwNjZQd3gxeEZSRC1icUU5SWsyTFdLWi1CVF9tRkNVUnF6RU9fUFlSMkFwMzVxdkVreEhqRzUtREt1YnZmSEg4Y05GSlY5YlpKdS1MUHBDM1UyZVBRWXRCWWJQQy1TbkpwT0xOTnlIRnVJRUtfYWpzTEdhQnlDRmpFaUtlX21zbVpadENMQXl2b1FKMndxZlJz?oc=5",
+      "source": "Reuters",
+      "importance": 10,
+      "sentiment": "bullish"
+    },
+    {
+      "headline": "Take-Two sticks with 'GTA VI' launch timeline, forecasts annual bookings below estimates - Reuters",
+      "date": "Thu, 21 May 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOd2dBdUEzSks5MlZadVAzQlhEUXBnaGxkRnN2Tk9TekZqSjdDRzNYMkRBUGFLRG1HYTNsYW9HVXNvalc1Z2Z4UzZhdnJoSmZwUXN1TGFzS2JoWk9wejJ2MmdJcE4tVzhjU2RUNFFsdFZQTjlPMjNqUUdtOFVpX2lFZmp3QmRBb3FrU3ZrUG8tZ1lNeEJOWlcxNnVmLUNwRHJTUjRVWGFQVy13ZnAxNXkzajNDWDA2bFJxb1A3Vk9B?oc=5",
+      "source": "Reuters",
+      "importance": 10,
+      "sentiment": "bullish"
+    },
+    {
+      "headline": "Rockstar Games Announces Grand Theft Auto VI Now Available - Take-Two Interactive Software, Inc.",
+      "date": "Thu, 19 Nov 2026 15:12:14 GMT",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSEZCcExlbGs1ZThBcU5jc3NJMUozdG1RWXh4UVB1Z0tFSjNubFJEdW0wMmJxTWtkTHZCLTUybDBOejhOS0JDOExmaDhab2NvbWJ5dXh0UmVsT1ZkRlRYUllnR3RNckpReWRIZ2ZtQ2ViQkpCNXJ4dFVxY0xfdWFBbjNHRUxobW9oNVZnT3RTNWVpYTQtY2xn?oc=5",
+      "source": "Google News",
+      "importance": 10,
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "'GTA VI' publisher Take-Two jumps as gamers relish blockbuster release - Reuters",
+      "date": "Thu, 19 Nov 2026 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTms1VVZUOTUyUjBnS3VLVjFBZU5SeW1UWDZNRDJqY2w1N3dlT2Z6OEU2MDNIdGRaMG9XRzZMZVZZWDhERVRWbVpSVnkxZFVtUU9wVmxhVTl4akNIN2p6d0JWSHJ1RzlpNnljZkFXTjBySlRHMVNaRXMtbDM5eFctekpJay03M1ZJM0JzdkpfTml3MWJOcVh6YnBvaVk3QTYyS2Rha2cxYUtpWF9TWjdr?oc=5",
+      "source": "Reuters",
+      "importance": 10,
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Take-Two's Rockstar Games says 'GTA VI' pre-orders to begin on June 25 - Reuters",
+      "date": "Thu, 18 Jun 2026 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaVh3OUpTZ0I0TEM3b3JQaEFFNkdOdTFzN0R1UEVOYnRUeVJaRDByNHhoV0doWWc4U0Q1N3VKeUUwUGpVU1BscUJHZGd3SE9VSTdrNEw1QXZYbmVhQU5hMnNEWTk1SzBoS2wzMmF0QTcxTTZ1OUgyOVFZVWNlVTcyNnVfcDV1VEk4azZwWEpaVnNoTmxTcVV4X2RXSURJMlVKeDZwcnBiVlZwUQ?oc=5",
+      "source": "Reuters",
+      "importance": 10,
+      "sentiment": "neutral"
     }
   ],
   "sentiment": {
-    "fan_excitement": 9,
-    "release_confidence": 8,
-    "short_term_risk": 7,
-    "long_term_upside": 8
+    "fan_excitement": 10,
+    "release_confidence": 9,
+    "short_term_risk": 6,
+    "long_term_upside": 9
   },
   "game_metrics": {
     "franchise_sales": "400M+",
@@ -1717,18 +1717,18 @@
       "source": "yfinance",
       "status": "error",
       "error": "No module named 'sklearn'",
-      "elapsed_sec": 1.3,
+      "elapsed_sec": 1.59,
       "category": "stock",
-      "last_fetched": "2026-12-11T03:51:52Z"
+      "last_fetched": "2026-12-11T20:24:04Z"
     },
     "feeds": [
       {
         "label": "Yahoo Finance",
         "status": "ok",
-        "items_raw": 18,
-        "elapsed_sec": 0.25,
+        "items_raw": 19,
+        "elapsed_sec": 0.09,
         "category": "financial",
-        "last_fetched": "2026-12-11T03:51:53Z"
+        "last_fetched": "2026-12-11T20:24:06Z"
       },
       {
         "label": "Reuters",
@@ -1736,63 +1736,63 @@
         "items_raw": 100,
         "elapsed_sec": 0.53,
         "category": "financial",
-        "last_fetched": "2026-12-11T03:51:53Z"
+        "last_fetched": "2026-12-11T20:24:06Z"
       },
       {
         "label": "Google News",
         "status": "ok",
         "items_raw": 100,
-        "elapsed_sec": 0.7,
+        "elapsed_sec": 0.59,
         "category": "aggregator",
-        "last_fetched": "2026-12-11T03:51:53Z"
+        "last_fetched": "2026-12-11T20:24:06Z"
       },
       {
         "label": "PlayStation Blog",
         "status": "ok",
         "items_raw": 10,
-        "elapsed_sec": 0.26,
+        "elapsed_sec": 0.99,
         "category": "platform",
-        "last_fetched": "2026-12-11T03:51:53Z"
+        "last_fetched": "2026-12-11T20:24:06Z"
       },
       {
         "label": "Xbox Wire",
         "status": "ok",
         "items_raw": 10,
-        "elapsed_sec": 0.16,
+        "elapsed_sec": 0.11,
         "category": "platform",
-        "last_fetched": "2026-12-11T03:51:53Z"
+        "last_fetched": "2026-12-11T20:24:06Z"
       },
       {
         "label": "IGN",
         "status": "ok",
         "items_raw": 20,
-        "elapsed_sec": 0.2,
+        "elapsed_sec": 0.09,
         "category": "gaming",
-        "last_fetched": "2026-12-11T03:51:53Z"
+        "last_fetched": "2026-12-11T20:24:06Z"
       },
       {
         "label": "GamesRadar",
         "status": "ok",
         "items_raw": 50,
-        "elapsed_sec": 0.18,
+        "elapsed_sec": 0.11,
         "category": "gaming",
-        "last_fetched": "2026-12-11T03:51:53Z"
+        "last_fetched": "2026-12-11T20:24:06Z"
       },
       {
         "label": "r/GTA6",
         "status": "empty",
         "items_raw": 0,
-        "elapsed_sec": 0.12,
+        "elapsed_sec": 0.11,
         "category": "community",
-        "last_fetched": "2026-12-11T03:51:53Z"
+        "last_fetched": "2026-12-11T20:24:06Z"
       }
     ],
     "summary": {
       "events_detected_total": 9,
       "fresh_this_run": 0,
       "news_items": 12,
-      "archive_count": 171,
-      "last_run_utc": "2026-12-11T03:51:52Z"
+      "archive_count": 172,
+      "last_run_utc": "2026-12-11T20:24:04Z"
     }
   },
   "alerts": [
