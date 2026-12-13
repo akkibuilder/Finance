@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-13T02:19:50Z",
-  "updated_at_local": "13 Dec 2026, 02:19",
+  "updated_at": "2026-12-13T16:22:54Z",
+  "updated_at_local": "13 Dec 2026, 16:22",
   "stock": {
     "ticker": "TKE.DE",
     "currency": "EUR",
@@ -1195,7 +1195,7 @@
       "days_to_launch": -24,
       "above_avg_pct": 5.99,
       "bearish_signals": 1,
-      "bullish_signals": 2
+      "bullish_signals": 3
     }
   },
   "events": [
@@ -1560,14 +1560,6 @@
       "sentiment": "neutral"
     },
     {
-      "headline": "Take-Two Interactive (TTWO) Exceeds Market Returns: Some Facts to Consider",
-      "date": "Wed, 09 Dec 2026 21:45:04 +0000",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/two-interactive-ttwo-exceeds-market-214504622.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "importance": 10,
-      "sentiment": "neutral"
-    },
-    {
       "headline": "Take-Two to unveil trailer for widely awaited 'GTA VI' next month - Reuters",
       "date": "Wed, 08 Nov 2023 08:00:00 GMT",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSEdHd0NqM1gwaENTcU40SUtIZ2pTSllybTVXUW5EY3FBTXJLZE1kTG9MZzdjcDd5MGVyeHdyeWJOR0c1Nm9adVFtb0E1S2xVeWk2X1VSbHI3QUNEVzhDTVNuamx3T0Fzbk1xS2ZVVUtlTDBSMFBFcnV1bzFtb1dhUUxJcml3ZHU1UEJOQnlsNHd6NG0yMWo1REZJYVVHeF9sYzRKczdjVWJoc0pIV3NvWWNuWkpMbU94?oc=5",
@@ -1635,6 +1627,14 @@
       "headline": "Scott Galloway: GTA VI Cost “About $1.4 Billion to Make.” Day One Paid It Back. Netflix Should Worry",
       "date": "Thu, 10 Dec 2026 13:32:23 +0000",
       "url": "https://www.tikr.com/blog/scott-galloway-gta-vi-cost-about-1-4-billion-to-make-day-one-paid-it-back-netflix-should-worry?ref=yahoofinance&amp;tlnk=yf-261210-63prwj88&amp;.tsrc=rss",
+      "source": "Yahoo Finance",
+      "importance": 10,
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Apple And GTA 6 Maker Take-Two Are Among This Analyst’s December Stocks To Sell — Here’s Why",
+      "date": "Thu, 10 Dec 2026 08:34:25 +0000",
+      "url": "https://stocktwits.com/news-articles/markets/equity/apple-and-gta-6-maker-take-two-analyst-december-stocks-to-sell/cN5ZD4YR9xb?.tsrc=rss",
       "source": "Yahoo Finance",
       "importance": 10,
       "sentiment": "neutral"
@@ -1707,82 +1707,82 @@
       "source": "yfinance",
       "status": "error",
       "error": "No module named 'sklearn'",
-      "elapsed_sec": 1.15,
+      "elapsed_sec": 1.56,
       "category": "stock",
-      "last_fetched": "2026-12-13T02:19:47Z"
+      "last_fetched": "2026-12-13T16:22:52Z"
     },
     "feeds": [
       {
         "label": "Yahoo Finance",
         "status": "ok",
         "items_raw": 19,
-        "elapsed_sec": 0.21,
+        "elapsed_sec": 0.35,
         "category": "financial",
-        "last_fetched": "2026-12-13T02:19:48Z"
+        "last_fetched": "2026-12-13T16:22:54Z"
       },
       {
         "label": "Reuters",
         "status": "ok",
         "items_raw": 100,
-        "elapsed_sec": 0.5,
+        "elapsed_sec": 0.54,
         "category": "financial",
-        "last_fetched": "2026-12-13T02:19:48Z"
+        "last_fetched": "2026-12-13T16:22:54Z"
       },
       {
         "label": "Google News",
         "status": "ok",
         "items_raw": 100,
-        "elapsed_sec": 0.57,
+        "elapsed_sec": 0.58,
         "category": "aggregator",
-        "last_fetched": "2026-12-13T02:19:48Z"
+        "last_fetched": "2026-12-13T16:22:54Z"
       },
       {
         "label": "PlayStation Blog",
         "status": "ok",
         "items_raw": 10,
-        "elapsed_sec": 2.74,
+        "elapsed_sec": 0.29,
         "category": "platform",
-        "last_fetched": "2026-12-13T02:19:48Z"
+        "last_fetched": "2026-12-13T16:22:54Z"
       },
       {
         "label": "Xbox Wire",
         "status": "ok",
         "items_raw": 10,
-        "elapsed_sec": 0.11,
+        "elapsed_sec": 0.23,
         "category": "platform",
-        "last_fetched": "2026-12-13T02:19:48Z"
+        "last_fetched": "2026-12-13T16:22:54Z"
       },
       {
         "label": "IGN",
         "status": "ok",
         "items_raw": 20,
-        "elapsed_sec": 0.12,
+        "elapsed_sec": 0.45,
         "category": "gaming",
-        "last_fetched": "2026-12-13T02:19:48Z"
+        "last_fetched": "2026-12-13T16:22:54Z"
       },
       {
         "label": "GamesRadar",
         "status": "ok",
         "items_raw": 50,
-        "elapsed_sec": 0.15,
+        "elapsed_sec": 0.18,
         "category": "gaming",
-        "last_fetched": "2026-12-13T02:19:48Z"
+        "last_fetched": "2026-12-13T16:22:54Z"
       },
       {
         "label": "r/GTA6",
         "status": "empty",
         "items_raw": 0,
-        "elapsed_sec": 0.16,
+        "elapsed_sec": 0.12,
         "category": "community",
-        "last_fetched": "2026-12-13T02:19:48Z"
+        "last_fetched": "2026-12-13T16:22:54Z"
       }
     ],
     "summary": {
       "events_detected_total": 9,
       "fresh_this_run": 0,
       "news_items": 12,
-      "archive_count": 173,
-      "last_run_utc": "2026-12-13T02:19:47Z"
+      "archive_count": 174,
+      "last_run_utc": "2026-12-13T16:22:52Z"
     }
   },
   "alerts": [
