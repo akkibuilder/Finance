@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T09:50:38Z",
-  "updated_at_local": "16 Dec 2026, 09:50",
+  "updated_at": "2026-12-16T19:45:38Z",
+  "updated_at_local": "16 Dec 2026, 19:45",
   "stock": {
     "ticker": "TKE.DE",
     "currency": "EUR",
@@ -1570,6 +1570,22 @@
       "sentiment": "neutral"
     },
     {
+      "headline": "The “Existential” Threat to Netflix and Disney Is Clawing Viewers Back From GTA VI, per Julia Alexander",
+      "date": "Wed, 16 Dec 2026 16:32:52 +0000",
+      "url": "https://www.tikr.com/blog/the-existential-threat-to-netflix-and-disney-is-clawing-viewers-back-from-gta-vi-per-julia-alexander?ref=yahoofinance&amp;tlnk=yf-261216-rqhvpjr7&amp;.tsrc=rss",
+      "source": "Yahoo Finance",
+      "importance": 10,
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Rockstar Releases GTA 6 Real Dimez Song With Jason Easter Egg | Grand theft auto vi - YouTube - Howl.Link",
+      "date": "Wed, 16 Dec 2026 13:56:29 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE56Zm52SmJ0SUoybDFPUnhqaXFuRzFyMUNZTWhFNW15R3VYQTdVRXV2emhsSE5jTHBlOGw0?oc=5",
+      "source": "Google News",
+      "importance": 10,
+      "sentiment": "neutral"
+    },
+    {
       "headline": "Take-Two to unveil trailer for widely awaited 'GTA VI' next month - Reuters",
       "date": "Wed, 08 Nov 2023 08:00:00 GMT",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSEdHd0NqM1gwaENTcU40SUtIZ2pTSllybTVXUW5EY3FBTXJLZE1kTG9MZzdjcDd5MGVyeHdyeWJOR0c1Nm9adVFtb0E1S2xVeWk2X1VSbHI3QUNEVzhDTVNuamx3T0Fzbk1xS2ZVVUtlTDBSMFBFcnV1bzFtb1dhUUxJcml3ZHU1UEJOQnlsNHd6NG0yMWo1REZJYVVHeF9sYzRKczdjVWJoc0pIV3NvWWNuWkpMbU94?oc=5",
@@ -1629,22 +1645,6 @@
       "headline": "Why Did Take-Two Stock Fall So Hard On Monday?",
       "date": "Tue, 15 Dec 2026 14:07:11 +0000",
       "url": "https://www.trefis.com/stock/ttwo/articles/635000/why-did-take-two-stock-fall-so-hard-on-monday/2026-12-15?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "importance": 10,
-      "sentiment": "neutral"
-    },
-    {
-      "headline": "Should You Trim Or Add To Your Take-Two Position?",
-      "date": "Tue, 15 Dec 2026 14:03:00 +0000",
-      "url": "https://www.trefis.com/stock/ttwo/articles/634898/should-you-trim-or-add-to-your-take-two-position/2026-12-15?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "importance": 10,
-      "sentiment": "neutral"
-    },
-    {
-      "headline": "Is Take-Two Interactive Software Stock Underperforming the Nasdaq?",
-      "date": "Tue, 15 Dec 2026 10:43:02 +0000",
-      "url": "https://www.barchart.com/story/news/9286052/is-take-two-interactive-software-stock-underperforming-the-nasdaq?.tsrc=rss",
       "source": "Yahoo Finance",
       "importance": 10,
       "sentiment": "neutral"
@@ -1717,82 +1717,82 @@
       "source": "yfinance",
       "status": "error",
       "error": "No module named 'sklearn'",
-      "elapsed_sec": 1.4,
+      "elapsed_sec": 1.59,
       "category": "stock",
-      "last_fetched": "2026-12-16T09:50:36Z"
+      "last_fetched": "2026-12-16T19:45:36Z"
     },
     "feeds": [
       {
         "label": "Yahoo Finance",
         "status": "ok",
         "items_raw": 19,
-        "elapsed_sec": 0.11,
+        "elapsed_sec": 0.36,
         "category": "financial",
-        "last_fetched": "2026-12-16T09:50:38Z"
+        "last_fetched": "2026-12-16T19:45:37Z"
       },
       {
         "label": "Reuters",
         "status": "ok",
         "items_raw": 100,
-        "elapsed_sec": 0.53,
+        "elapsed_sec": 0.54,
         "category": "financial",
-        "last_fetched": "2026-12-16T09:50:38Z"
+        "last_fetched": "2026-12-16T19:45:37Z"
       },
       {
         "label": "Google News",
         "status": "ok",
         "items_raw": 100,
-        "elapsed_sec": 0.57,
+        "elapsed_sec": 0.59,
         "category": "aggregator",
-        "last_fetched": "2026-12-16T09:50:38Z"
+        "last_fetched": "2026-12-16T19:45:37Z"
       },
       {
         "label": "PlayStation Blog",
         "status": "ok",
         "items_raw": 10,
-        "elapsed_sec": 0.52,
+        "elapsed_sec": 0.71,
         "category": "platform",
-        "last_fetched": "2026-12-16T09:50:38Z"
+        "last_fetched": "2026-12-16T19:45:37Z"
       },
       {
         "label": "Xbox Wire",
         "status": "ok",
         "items_raw": 10,
-        "elapsed_sec": 0.12,
+        "elapsed_sec": 0.18,
         "category": "platform",
-        "last_fetched": "2026-12-16T09:50:38Z"
+        "last_fetched": "2026-12-16T19:45:37Z"
       },
       {
         "label": "IGN",
         "status": "ok",
         "items_raw": 20,
-        "elapsed_sec": 0.05,
+        "elapsed_sec": 0.29,
         "category": "gaming",
-        "last_fetched": "2026-12-16T09:50:38Z"
+        "last_fetched": "2026-12-16T19:45:37Z"
       },
       {
         "label": "GamesRadar",
         "status": "ok",
         "items_raw": 50,
-        "elapsed_sec": 0.11,
+        "elapsed_sec": 0.22,
         "category": "gaming",
-        "last_fetched": "2026-12-16T09:50:38Z"
+        "last_fetched": "2026-12-16T19:45:37Z"
       },
       {
         "label": "r/GTA6",
         "status": "empty",
         "items_raw": 0,
-        "elapsed_sec": 0.11,
+        "elapsed_sec": 0.21,
         "category": "community",
-        "last_fetched": "2026-12-16T09:50:38Z"
+        "last_fetched": "2026-12-16T19:45:37Z"
       }
     ],
     "summary": {
       "events_detected_total": 9,
       "fresh_this_run": 0,
       "news_items": 12,
-      "archive_count": 176,
-      "last_run_utc": "2026-12-16T09:50:36Z"
+      "archive_count": 177,
+      "last_run_utc": "2026-12-16T19:45:36Z"
     }
   },
   "alerts": [
