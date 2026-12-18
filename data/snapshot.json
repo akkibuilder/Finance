@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T01:56:10Z",
-  "updated_at_local": "18 Dec 2026, 01:56",
+  "updated_at": "2026-12-18T07:43:29Z",
+  "updated_at_local": "18 Dec 2026, 07:43",
   "stock": {
     "ticker": "TKE.DE",
     "currency": "EUR",
@@ -1717,82 +1717,82 @@
       "source": "yfinance",
       "status": "error",
       "error": "Price repair (repair=True) requires scikit-learn. Install with: pip install 'yfinance[repair]'",
-      "elapsed_sec": 1.18,
+      "elapsed_sec": 0.57,
       "category": "stock",
-      "last_fetched": "2026-12-18T01:56:08Z"
+      "last_fetched": "2026-12-18T07:43:28Z"
     },
     "feeds": [
       {
         "label": "Yahoo Finance",
         "status": "ok",
         "items_raw": 18,
-        "elapsed_sec": 0.13,
+        "elapsed_sec": 0.2,
         "category": "financial",
-        "last_fetched": "2026-12-18T01:56:10Z"
+        "last_fetched": "2026-12-18T07:43:29Z"
       },
       {
         "label": "Reuters",
         "status": "ok",
         "items_raw": 100,
-        "elapsed_sec": 0.48,
+        "elapsed_sec": 0.52,
         "category": "financial",
-        "last_fetched": "2026-12-18T01:56:10Z"
+        "last_fetched": "2026-12-18T07:43:29Z"
       },
       {
         "label": "Google News",
         "status": "ok",
         "items_raw": 100,
-        "elapsed_sec": 0.62,
+        "elapsed_sec": 0.57,
         "category": "aggregator",
-        "last_fetched": "2026-12-18T01:56:10Z"
+        "last_fetched": "2026-12-18T07:43:29Z"
       },
       {
         "label": "PlayStation Blog",
         "status": "ok",
         "items_raw": 10,
-        "elapsed_sec": 0.19,
+        "elapsed_sec": 0.2,
         "category": "platform",
-        "last_fetched": "2026-12-18T01:56:10Z"
+        "last_fetched": "2026-12-18T07:43:29Z"
       },
       {
         "label": "Xbox Wire",
         "status": "ok",
         "items_raw": 10,
-        "elapsed_sec": 0.39,
+        "elapsed_sec": 0.22,
         "category": "platform",
-        "last_fetched": "2026-12-18T01:56:10Z"
+        "last_fetched": "2026-12-18T07:43:29Z"
       },
       {
         "label": "IGN",
         "status": "ok",
         "items_raw": 20,
-        "elapsed_sec": 0.26,
+        "elapsed_sec": 0.15,
         "category": "gaming",
-        "last_fetched": "2026-12-18T01:56:10Z"
+        "last_fetched": "2026-12-18T07:43:29Z"
       },
       {
         "label": "GamesRadar",
         "status": "ok",
         "items_raw": 50,
-        "elapsed_sec": 0.13,
+        "elapsed_sec": 0.15,
         "category": "gaming",
-        "last_fetched": "2026-12-18T01:56:10Z"
+        "last_fetched": "2026-12-18T07:43:29Z"
       },
       {
         "label": "r/GTA6",
         "status": "empty",
         "items_raw": 0,
-        "elapsed_sec": 0.07,
+        "elapsed_sec": 0.09,
         "category": "community",
-        "last_fetched": "2026-12-18T01:56:10Z"
+        "last_fetched": "2026-12-18T07:43:29Z"
       }
     ],
     "summary": {
       "events_detected_total": 9,
       "fresh_this_run": 0,
       "news_items": 12,
-      "archive_count": 178,
-      "last_run_utc": "2026-12-18T01:56:08Z"
+      "archive_count": 179,
+      "last_run_utc": "2026-12-18T07:43:28Z"
     }
   },
   "alerts": [
