@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T14:26:11Z",
-  "updated_at_local": "18 Dec 2026, 14:26",
+  "updated_at": "2026-12-18T19:09:20Z",
+  "updated_at_local": "18 Dec 2026, 19:09",
   "stock": {
     "ticker": "TKE.DE",
     "currency": "EUR",
@@ -1602,22 +1602,6 @@
       "sentiment": "bullish"
     },
     {
-      "headline": "Take-Two confirms GTA VI leak, says game development unaffected - Reuters",
-      "date": "Tue, 20 Sep 2022 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQN2pXXzJmNEJrZldpQkFYeEI4U3NCUGZvVkhjcVFlcVo1NV92QVhDcnhrWThqQzcybnJFQmp4cGF6bFZSb2F1V2RSVVlxaVZLN2p1RUJJMjI4XzYzRkxhcXA0LXNPUEFuQlh2a2xGMHpZZXNDQ3VZWUhiYXdYdVgwUXRaRXVJMEM4ME9uSlBhcGtHdEFTTS16bWRScnA4NE04a0JwQ3RRUExWZXpwYTVuT1Y3SDU?oc=5",
-      "source": "Reuters",
-      "importance": 10,
-      "sentiment": "bearish"
-    },
-    {
-      "headline": "'Grand Theft Auto' maker Take-Two to let go 5% of staff, scrap some projects - Reuters",
-      "date": "Tue, 16 Apr 2024 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaGltdV85OGpseXBvLVptYmdvZlZZN2xYMGN3SkxSN21QNHVDOE8zMVJ1RDU5SUJDWFh1MjdXamhpTTVMZ0ZnQmc1Zkg0MXhFTEJ3andreWpDWG52LXJpSkhNWUZpVk1UVHRSeHh4T2VqbkxtWVJQdlJwMTlvaDRSRU02WGZuM2lsTllPUWNUcE0?oc=5",
-      "source": "Reuters",
-      "importance": 10,
-      "sentiment": "neutral"
-    },
-    {
       "headline": "Take-Two Interactive (TTWO) Stock Moves -1.18%: What You Should Know",
       "date": "Tue, 15 Dec 2026 21:50:06 +0000",
       "url": "https://finance.yahoo.com/markets/stocks/articles/two-interactive-ttwo-stock-moves-215006914.html?.tsrc=rss",
@@ -1648,12 +1632,28 @@
       "source": "Yahoo Finance",
       "importance": 10,
       "sentiment": "neutral"
+    },
+    {
+      "headline": "Why Did Take-Two Stock Fall So Hard On Monday?",
+      "date": "Tue, 15 Dec 2026 14:07:11 +0000",
+      "url": "https://www.trefis.com/stock/ttwo/articles/635000/why-did-take-two-stock-fall-so-hard-on-monday/2026-12-15?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "importance": 10,
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Should You Trim Or Add To Your Take-Two Position?",
+      "date": "Tue, 15 Dec 2026 14:03:00 +0000",
+      "url": "https://www.trefis.com/stock/ttwo/articles/634898/should-you-trim-or-add-to-your-take-two-position/2026-12-15?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "importance": 10,
+      "sentiment": "neutral"
     }
   ],
   "sentiment": {
     "fan_excitement": 9,
-    "release_confidence": 8,
-    "short_term_risk": 7,
+    "release_confidence": 9,
+    "short_term_risk": 6,
     "long_term_upside": 8
   },
   "game_metrics": {
@@ -1717,34 +1717,34 @@
       "source": "yfinance",
       "status": "error",
       "error": "Price repair (repair=True) requires scikit-learn. Install with: pip install 'yfinance[repair]'",
-      "elapsed_sec": 0.91,
+      "elapsed_sec": 0.85,
       "category": "stock",
-      "last_fetched": "2026-12-18T14:26:10Z"
+      "last_fetched": "2026-12-18T19:09:19Z"
     },
     "feeds": [
       {
         "label": "Yahoo Finance",
         "status": "ok",
         "items_raw": 17,
-        "elapsed_sec": 0.22,
+        "elapsed_sec": 0.16,
         "category": "financial",
-        "last_fetched": "2026-12-18T14:26:10Z"
+        "last_fetched": "2026-12-18T19:09:19Z"
       },
       {
         "label": "Reuters",
         "status": "ok",
         "items_raw": 100,
-        "elapsed_sec": 0.57,
+        "elapsed_sec": 0.48,
         "category": "financial",
-        "last_fetched": "2026-12-18T14:26:10Z"
+        "last_fetched": "2026-12-18T19:09:19Z"
       },
       {
         "label": "Google News",
         "status": "ok",
         "items_raw": 100,
-        "elapsed_sec": 0.59,
+        "elapsed_sec": 0.71,
         "category": "aggregator",
-        "last_fetched": "2026-12-18T14:26:10Z"
+        "last_fetched": "2026-12-18T19:09:19Z"
       },
       {
         "label": "PlayStation Blog",
@@ -1752,39 +1752,39 @@
         "items_raw": 10,
         "elapsed_sec": 0.25,
         "category": "platform",
-        "last_fetched": "2026-12-18T14:26:10Z"
+        "last_fetched": "2026-12-18T19:09:19Z"
       },
       {
         "label": "Xbox Wire",
         "status": "ok",
         "items_raw": 10,
-        "elapsed_sec": 0.34,
+        "elapsed_sec": 0.14,
         "category": "platform",
-        "last_fetched": "2026-12-18T14:26:10Z"
+        "last_fetched": "2026-12-18T19:09:19Z"
       },
       {
         "label": "IGN",
         "status": "ok",
         "items_raw": 20,
-        "elapsed_sec": 0.13,
+        "elapsed_sec": 0.36,
         "category": "gaming",
-        "last_fetched": "2026-12-18T14:26:10Z"
+        "last_fetched": "2026-12-18T19:09:19Z"
       },
       {
         "label": "GamesRadar",
         "status": "ok",
         "items_raw": 50,
-        "elapsed_sec": 0.12,
+        "elapsed_sec": 0.19,
         "category": "gaming",
-        "last_fetched": "2026-12-18T14:26:10Z"
+        "last_fetched": "2026-12-18T19:09:19Z"
       },
       {
         "label": "r/GTA6",
         "status": "empty",
         "items_raw": 0,
-        "elapsed_sec": 0.09,
+        "elapsed_sec": 0.12,
         "category": "community",
-        "last_fetched": "2026-12-18T14:26:10Z"
+        "last_fetched": "2026-12-18T19:09:19Z"
       }
     ],
     "summary": {
@@ -1792,7 +1792,7 @@
       "fresh_this_run": 0,
       "news_items": 12,
       "archive_count": 179,
-      "last_run_utc": "2026-12-18T14:26:10Z"
+      "last_run_utc": "2026-12-18T19:09:19Z"
     }
   },
   "alerts": [
