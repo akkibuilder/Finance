@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-19T01:51:27Z",
-  "updated_at_local": "19 Dec 2026, 01:51",
+  "updated_at": "2026-12-19T07:22:29Z",
+  "updated_at_local": "19 Dec 2026, 07:22",
   "stock": {
     "ticker": "TKE.DE",
     "currency": "EUR",
@@ -1200,7 +1200,7 @@
       "days_to_launch": -30,
       "above_avg_pct": 2.41,
       "bearish_signals": 0,
-      "bullish_signals": 2
+      "bullish_signals": 1
     }
   },
   "events": [
@@ -1549,6 +1549,14 @@
   "next_catalyst": null,
   "news": [
     {
+      "headline": "Rockstar promotes GTA VI in China despite lack of sales approval - Reuters",
+      "date": "Wed, 18 Nov 2026 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVmEzTWFRSTRmdDg5emtqSER1aTNfQVNMd1pWV3FzVFRZR0xGSzRBTzZ3aV9WRmN3Q2F1eDdHTlp6OW9vS0FrZll2MldBVzFaa1hFVURoSjA5cFc0cGhZN21DV2RGdTFEdHpILW5kVk5JdFNuaEdzbEhfdzJVVDY1eVpkbTRmLUxrYmliYURCSU81NV92Q2c1VF9NeHFYamQxSkF0c0x1a28?oc=5",
+      "source": "Reuters",
+      "importance": 10,
+      "sentiment": "neutral"
+    },
+    {
       "headline": "Take-Two Interactive (TTWO) Stock Dips While Market Gains: Key Facts",
       "date": "Wed, 16 Dec 2026 21:45:06 +0000",
       "url": "https://finance.yahoo.com/markets/stocks/articles/two-interactive-ttwo-stock-dips-214506097.html?.tsrc=rss",
@@ -1571,6 +1579,14 @@
       "source": "Yahoo Finance",
       "importance": 10,
       "sentiment": "neutral"
+    },
+    {
+      "headline": "Take-Two to unveil trailer for widely awaited 'GTA VI' next month - Reuters",
+      "date": "Wed, 08 Nov 2023 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSEdHd0NqM1gwaENTcU40SUtIZ2pTSllybTVXUW5EY3FBTXJLZE1kTG9MZzdjcDd5MGVyeHdyeWJOR0c1Nm9adVFtb0E1S2xVeWk2X1VSbHI3QUNEVzhDTVNuamx3T0Fzbk1xS2ZVVUtlTDBSMFBFcnV1bzFtb1dhUUxJcml3ZHU1UEJOQnlsNHd6NG0yMWo1REZJYVVHeF9sYzRKczdjVWJoc0pIV3NvWWNuWkpMbU94?oc=5",
+      "source": "Reuters",
+      "importance": 10,
+      "sentiment": "bullish"
     },
     {
       "headline": "Take-Two Interactive (TTWO) Stock Moves -1.18%: What You Should Know",
@@ -1627,29 +1643,13 @@
       "source": "Yahoo Finance",
       "importance": 10,
       "sentiment": "neutral"
-    },
-    {
-      "headline": "Take-Two Interactive (TTWO) Gets Hammered on Wall Street. This AI Model Has Investors Worried",
-      "date": "Tue, 15 Dec 2026 02:03:38 +0000",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/two-interactive-ttwo-gets-hammered-020338879.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "importance": 10,
-      "sentiment": "neutral"
-    },
-    {
-      "headline": "Take-Two’s Forecast Implies “Something Like 34 Million Copies” of GTA 6, Nicole Lapin Says. Is the Guide Too Conservative?",
-      "date": "Fri, 18 Dec 2026 19:08:45 +0000",
-      "url": "https://www.tikr.com/blog/take-twos-forecast-implies-something-like-34-million-copies-of-gta-6-nicole-lapin-says-is-the-guide-too-conservative?ref=yahoofinance&amp;tlnk=yf-261218-84vr8hvj&amp;.tsrc=rss",
-      "source": "Yahoo Finance",
-      "importance": 10,
-      "sentiment": "neutral"
     }
   ],
   "sentiment": {
     "fan_excitement": 8,
     "release_confidence": 9,
     "short_term_risk": 6,
-    "long_term_upside": 7
+    "long_term_upside": 8
   },
   "game_metrics": {
     "franchise_sales": "400M+",
@@ -1712,66 +1712,66 @@
       "source": "yfinance",
       "status": "error",
       "error": "Price repair (repair=True) requires scikit-learn. Install with: pip install 'yfinance[repair]'",
-      "elapsed_sec": 0.82,
+      "elapsed_sec": 0.77,
       "category": "stock",
-      "last_fetched": "2026-12-19T01:51:17Z"
+      "last_fetched": "2026-12-19T07:22:27Z"
     },
     "feeds": [
       {
         "label": "Yahoo Finance",
         "status": "ok",
         "items_raw": 17,
-        "elapsed_sec": 0.1,
+        "elapsed_sec": 0.19,
         "category": "financial",
-        "last_fetched": "2026-12-19T01:51:18Z"
+        "last_fetched": "2026-12-19T07:22:28Z"
       },
       {
         "label": "Reuters",
-        "status": "empty",
-        "items_raw": 0,
-        "elapsed_sec": 7.43,
+        "status": "ok",
+        "items_raw": 100,
+        "elapsed_sec": 0.41,
         "category": "financial",
-        "last_fetched": "2026-12-19T01:51:18Z"
+        "last_fetched": "2026-12-19T07:22:28Z"
       },
       {
         "label": "Google News",
-        "status": "empty",
-        "items_raw": 0,
-        "elapsed_sec": 9.21,
+        "status": "ok",
+        "items_raw": 100,
+        "elapsed_sec": 0.55,
         "category": "aggregator",
-        "last_fetched": "2026-12-19T01:51:18Z"
+        "last_fetched": "2026-12-19T07:22:28Z"
       },
       {
         "label": "PlayStation Blog",
         "status": "ok",
         "items_raw": 10,
-        "elapsed_sec": 0.43,
+        "elapsed_sec": 0.56,
         "category": "platform",
-        "last_fetched": "2026-12-19T01:51:18Z"
+        "last_fetched": "2026-12-19T07:22:28Z"
       },
       {
         "label": "Xbox Wire",
         "status": "ok",
         "items_raw": 10,
-        "elapsed_sec": 0.08,
+        "elapsed_sec": 0.11,
         "category": "platform",
-        "last_fetched": "2026-12-19T01:51:18Z"
+        "last_fetched": "2026-12-19T07:22:28Z"
       },
       {
         "label": "IGN",
         "status": "ok",
         "items_raw": 20,
-        "elapsed_sec": 0.29,
+        "elapsed_sec": 0.46,
         "category": "gaming",
-        "last_fetched": "2026-12-19T01:51:18Z"
+        "last_fetched": "2026-12-19T07:22:28Z"
       },
       {
         "label": "GamesRadar",
         "status": "ok",
         "items_raw": 50,
-        "elapsed_sec": 0.1,
+        "elapsed_sec": 0.25,
         "category": "gaming",
-        "last_fetched": "2026-12-19T01:51:18Z"
+        "last_fetched": "2026-12-19T07:22:28Z"
       },
       {
         "label": "r/GTA6",
@@ -1779,15 +1779,15 @@
         "items_raw": 0,
         "elapsed_sec": 0.12,
         "category": "community",
-        "last_fetched": "2026-12-19T01:51:18Z"
+        "last_fetched": "2026-12-19T07:22:28Z"
       }
     ],
     "summary": {
       "events_detected_total": 9,
       "fresh_this_run": 0,
       "news_items": 12,
-      "archive_count": 179,
-      "last_run_utc": "2026-12-19T01:51:17Z"
+      "archive_count": 180,
+      "last_run_utc": "2026-12-19T07:22:27Z"
     }
   },
   "alerts": [
