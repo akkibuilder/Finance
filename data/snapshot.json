@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-29T04:00:09Z",
-  "updated_at_local": "29 Dec 2026, 04:00",
+  "updated_at": "2026-12-29T12:16:21Z",
+  "updated_at_local": "29 Dec 2026, 12:16",
   "stock": {
     "ticker": "TKE.DE",
     "currency": "EUR",
@@ -1594,6 +1594,14 @@
       "sentiment": "bullish"
     },
     {
+      "headline": "Rockstar Games and Take-Two Sued Over GTA 6 Character - Coinpaper",
+      "date": "Tue, 29 Dec 2026 05:20:33 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZG96NzBkXzNIWDNMcFotbjlzNWo0bExjLWxWZi11aS1xU2VvcGkzeUpXLTJIT3FQcndWdVJqbDdkUUZvbU9WcHZLS3hzeWd5SmZ4ZmpNTHJsVExsN1VNQTdHbXdlOHhOQ0RDd1R2UGl1SHlzazZ2VGlBVVhENURsSW1qb0I5TG9f?oc=5",
+      "source": "Google News",
+      "importance": 10,
+      "sentiment": "neutral"
+    },
+    {
       "headline": "Take-Two Interactive (TTWO) Rises As Market Takes a Dip: Key Facts",
       "date": "Tue, 22 Dec 2026 21:50:04 +0000",
       "url": "https://finance.yahoo.com/markets/stocks/articles/two-interactive-ttwo-rises-market-215004117.html?.tsrc=rss",
@@ -1640,18 +1648,10 @@
       "source": "Reuters",
       "importance": 10,
       "sentiment": "bullish"
-    },
-    {
-      "headline": "Take-Two sticks with 'GTA VI' launch timeline, forecasts annual bookings below estimates - Reuters",
-      "date": "Thu, 21 May 2026 07:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOd2dBdUEzSks5MlZadVAzQlhEUXBnaGxkRnN2Tk9TekZqSjdDRzNYMkRBUGFLRG1HYTNsYW9HVXNvalc1Z2Z4UzZhdnJoSmZwUXN1TGFzS2JoWk9wejJ2MmdJcE4tVzhjU2RUNFFsdFZQTjlPMjNqUUdtOFVpX2lFZmp3QmRBb3FrU3ZrUG8tZ1lNeEJOWlcxNnVmLUNwRHJTUjRVWGFQVy13ZnAxNXkzajNDWDA2bFJxb1A3Vk9B?oc=5",
-      "source": "Reuters",
-      "importance": 10,
-      "sentiment": "bullish"
     }
   ],
   "sentiment": {
-    "fan_excitement": 9,
+    "fan_excitement": 8,
     "release_confidence": 8,
     "short_term_risk": 7,
     "long_term_upside": 8
@@ -1717,82 +1717,82 @@
       "source": "yfinance",
       "status": "error",
       "error": "Price repair (repair=True) requires scikit-learn. Install with: pip install 'yfinance[repair]'",
-      "elapsed_sec": 0.95,
+      "elapsed_sec": 0.88,
       "category": "stock",
-      "last_fetched": "2026-12-29T04:00:05Z"
+      "last_fetched": "2026-12-29T12:16:20Z"
     },
     "feeds": [
       {
         "label": "Yahoo Finance",
         "status": "ok",
         "items_raw": 20,
-        "elapsed_sec": 0.39,
+        "elapsed_sec": 0.18,
         "category": "financial",
-        "last_fetched": "2026-12-29T04:00:06Z"
+        "last_fetched": "2026-12-29T12:16:20Z"
       },
       {
         "label": "Reuters",
         "status": "ok",
         "items_raw": 100,
-        "elapsed_sec": 0.52,
+        "elapsed_sec": 0.43,
         "category": "financial",
-        "last_fetched": "2026-12-29T04:00:06Z"
+        "last_fetched": "2026-12-29T12:16:20Z"
       },
       {
         "label": "Google News",
         "status": "ok",
         "items_raw": 100,
-        "elapsed_sec": 0.7,
+        "elapsed_sec": 0.52,
         "category": "aggregator",
-        "last_fetched": "2026-12-29T04:00:06Z"
+        "last_fetched": "2026-12-29T12:16:20Z"
       },
       {
         "label": "PlayStation Blog",
         "status": "ok",
         "items_raw": 10,
-        "elapsed_sec": 3.14,
+        "elapsed_sec": 0.36,
         "category": "platform",
-        "last_fetched": "2026-12-29T04:00:06Z"
+        "last_fetched": "2026-12-29T12:16:20Z"
       },
       {
         "label": "Xbox Wire",
         "status": "ok",
         "items_raw": 10,
-        "elapsed_sec": 0.26,
+        "elapsed_sec": 0.11,
         "category": "platform",
-        "last_fetched": "2026-12-29T04:00:06Z"
+        "last_fetched": "2026-12-29T12:16:20Z"
       },
       {
         "label": "IGN",
         "status": "ok",
         "items_raw": 20,
-        "elapsed_sec": 0.18,
+        "elapsed_sec": 0.46,
         "category": "gaming",
-        "last_fetched": "2026-12-29T04:00:06Z"
+        "last_fetched": "2026-12-29T12:16:20Z"
       },
       {
         "label": "GamesRadar",
         "status": "ok",
         "items_raw": 50,
-        "elapsed_sec": 0.16,
+        "elapsed_sec": 0.11,
         "category": "gaming",
-        "last_fetched": "2026-12-29T04:00:06Z"
+        "last_fetched": "2026-12-29T12:16:20Z"
       },
       {
         "label": "r/GTA6",
         "status": "empty",
         "items_raw": 0,
-        "elapsed_sec": 0.13,
+        "elapsed_sec": 0.11,
         "category": "community",
-        "last_fetched": "2026-12-29T04:00:06Z"
+        "last_fetched": "2026-12-29T12:16:20Z"
       }
     ],
     "summary": {
       "events_detected_total": 9,
       "fresh_this_run": 0,
       "news_items": 12,
-      "archive_count": 189,
-      "last_run_utc": "2026-12-29T04:00:05Z"
+      "archive_count": 190,
+      "last_run_utc": "2026-12-29T12:16:20Z"
     }
   },
   "alerts": [
