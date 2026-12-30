@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T08:17:01Z",
-  "updated_at_local": "30 Dec 2026, 08:17",
+  "updated_at": "2026-12-30T16:22:03Z",
+  "updated_at_local": "30 Dec 2026, 16:22",
   "stock": {
     "ticker": "TKE.DE",
     "currency": "EUR",
@@ -1554,6 +1554,22 @@
   "next_catalyst": null,
   "news": [
     {
+      "headline": "Take Two Interactive Software (TTWO) After GTA VI Launch, Is The Valuation Already Priced In?",
+      "date": "Wed, 30 Dec 2026 14:10:36 +0000",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/two-interactive-software-ttwo-gta-141036459.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "importance": 10,
+      "sentiment": "bullish"
+    },
+    {
+      "headline": "GTA 6 Is “Bigger Than Any Movie in History.” Is Take-Two’s Guide Too Cautious?",
+      "date": "Wed, 30 Dec 2026 10:04:53 +0000",
+      "url": "https://www.tikr.com/blog/gta-6-take-two-stock-guidance?ref=yahoofinance&amp;tlnk=yf-261230-f36fjfv6&amp;.tsrc=rss",
+      "source": "Yahoo Finance",
+      "importance": 10,
+      "sentiment": "neutral"
+    },
+    {
       "headline": "Rockstar Games and Take-Two Sued Over GTA 6 Character - CryptoRank",
       "date": "Wed, 30 Dec 2026 06:27:39 GMT",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZmgxLU5mWG9oQWVjQ2VGTkRIQ09MWXprb0RBVnY0ZDhOOUdUa09HYmc0ZWliQ2RYUGgxUncydDBydF96OEZWV2E2ZllGMHJoLU8tQm5fZEg5dVpUZ29UaGZ1d2hLR1BmSzc2bTFiRDV3QmI1M1h2VWE1XzRCd3VZMUNfYm5xY3V0dC05V1NsRE5yY0dfSkE?oc=5",
@@ -1632,29 +1648,13 @@
       "source": "Yahoo Finance",
       "importance": 10,
       "sentiment": "neutral"
-    },
-    {
-      "headline": "Unity vs. Take-Two: Which Gaming Stock Is the Better Buy Right Now?",
-      "date": "Tue, 22 Dec 2026 14:14:00 +0000",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/unity-vs-two-gaming-stock-141400812.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "importance": 10,
-      "sentiment": "neutral"
-    },
-    {
-      "headline": "Wall Street Analysts Believe Take-Two (TTWO) Could Rally 39.61%: Here's is How to Trade",
-      "date": "Tue, 22 Dec 2026 13:55:04 +0000",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-believe-two-135504542.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "importance": 10,
-      "sentiment": "neutral"
     }
   ],
   "sentiment": {
     "fan_excitement": 8,
     "release_confidence": 9,
     "short_term_risk": 6,
-    "long_term_upside": 7
+    "long_term_upside": 8
   },
   "game_metrics": {
     "franchise_sales": "400M+",
@@ -1717,66 +1717,66 @@
       "source": "yfinance",
       "status": "error",
       "error": "Price repair (repair=True) requires scikit-learn. Install with: pip install 'yfinance[repair]'",
-      "elapsed_sec": 0.87,
+      "elapsed_sec": 0.82,
       "category": "stock",
-      "last_fetched": "2026-12-30T08:17:00Z"
+      "last_fetched": "2026-12-30T16:22:02Z"
     },
     "feeds": [
       {
         "label": "Yahoo Finance",
         "status": "ok",
         "items_raw": 20,
-        "elapsed_sec": 0.17,
+        "elapsed_sec": 0.3,
         "category": "financial",
-        "last_fetched": "2026-12-30T08:17:01Z"
+        "last_fetched": "2026-12-30T16:22:03Z"
       },
       {
         "label": "Reuters",
         "status": "ok",
         "items_raw": 100,
-        "elapsed_sec": 0.46,
+        "elapsed_sec": 0.54,
         "category": "financial",
-        "last_fetched": "2026-12-30T08:17:01Z"
+        "last_fetched": "2026-12-30T16:22:03Z"
       },
       {
         "label": "Google News",
         "status": "ok",
         "items_raw": 100,
-        "elapsed_sec": 0.54,
+        "elapsed_sec": 0.57,
         "category": "aggregator",
-        "last_fetched": "2026-12-30T08:17:01Z"
+        "last_fetched": "2026-12-30T16:22:03Z"
       },
       {
         "label": "PlayStation Blog",
         "status": "ok",
         "items_raw": 10,
-        "elapsed_sec": 0.31,
+        "elapsed_sec": 0.62,
         "category": "platform",
-        "last_fetched": "2026-12-30T08:17:01Z"
+        "last_fetched": "2026-12-30T16:22:03Z"
       },
       {
         "label": "Xbox Wire",
         "status": "ok",
         "items_raw": 10,
-        "elapsed_sec": 0.09,
+        "elapsed_sec": 0.24,
         "category": "platform",
-        "last_fetched": "2026-12-30T08:17:01Z"
+        "last_fetched": "2026-12-30T16:22:03Z"
       },
       {
         "label": "IGN",
         "status": "ok",
         "items_raw": 20,
-        "elapsed_sec": 0.45,
+        "elapsed_sec": 0.51,
         "category": "gaming",
-        "last_fetched": "2026-12-30T08:17:01Z"
+        "last_fetched": "2026-12-30T16:22:03Z"
       },
       {
         "label": "GamesRadar",
         "status": "ok",
         "items_raw": 50,
-        "elapsed_sec": 0.12,
+        "elapsed_sec": 0.27,
         "category": "gaming",
-        "last_fetched": "2026-12-30T08:17:01Z"
+        "last_fetched": "2026-12-30T16:22:03Z"
       },
       {
         "label": "r/GTA6",
@@ -1784,7 +1784,7 @@
         "items_raw": 0,
         "elapsed_sec": 0.1,
         "category": "community",
-        "last_fetched": "2026-12-30T08:17:01Z"
+        "last_fetched": "2026-12-30T16:22:03Z"
       }
     ],
     "summary": {
@@ -1792,7 +1792,7 @@
       "fresh_this_run": 0,
       "news_items": 12,
       "archive_count": 191,
-      "last_run_utc": "2026-12-30T08:17:00Z"
+      "last_run_utc": "2026-12-30T16:22:02Z"
     }
   },
   "alerts": [
