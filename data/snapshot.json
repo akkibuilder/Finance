@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T16:22:03Z",
-  "updated_at_local": "30 Dec 2026, 16:22",
+  "updated_at": "2026-12-30T22:17:10Z",
+  "updated_at_local": "30 Dec 2026, 22:17",
   "stock": {
     "ticker": "TKE.DE",
     "currency": "EUR",
@@ -1554,6 +1554,14 @@
   "next_catalyst": null,
   "news": [
     {
+      "headline": "Rockstar Games and Take-Two Sued Over GTA 6 Character - Coinpaper",
+      "date": "Wed, 30 Dec 2026 21:43:44 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZG96NzBkXzNIWDNMcFotbjlzNWo0bExjLWxWZi11aS1xU2VvcGkzeUpXLTJIT3FQcndWdVJqbDdkUUZvbU9WcHZLS3hzeWd5SmZ4ZmpNTHJsVExsN1VNQTdHbXdlOHhOQ0RDd1R2UGl1SHlzazZ2VGlBVVhENURsSW1qb0I5TG9f?oc=5",
+      "source": "Google News",
+      "importance": 10,
+      "sentiment": "neutral"
+    },
+    {
       "headline": "Take Two Interactive Software (TTWO) After GTA VI Launch, Is The Valuation Already Priced In?",
       "date": "Wed, 30 Dec 2026 14:10:36 +0000",
       "url": "https://finance.yahoo.com/markets/stocks/articles/two-interactive-software-ttwo-gta-141036459.html?.tsrc=rss",
@@ -1640,14 +1648,6 @@
       "source": "Yahoo Finance",
       "importance": 10,
       "sentiment": "neutral"
-    },
-    {
-      "headline": "Take-Two Interactive (TTWO) Rises As Market Takes a Dip: Key Facts",
-      "date": "Tue, 22 Dec 2026 21:50:04 +0000",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/two-interactive-ttwo-rises-market-215004117.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "importance": 10,
-      "sentiment": "neutral"
     }
   ],
   "sentiment": {
@@ -1717,74 +1717,74 @@
       "source": "yfinance",
       "status": "error",
       "error": "Price repair (repair=True) requires scikit-learn. Install with: pip install 'yfinance[repair]'",
-      "elapsed_sec": 0.82,
+      "elapsed_sec": 1.05,
       "category": "stock",
-      "last_fetched": "2026-12-30T16:22:02Z"
+      "last_fetched": "2026-12-30T22:17:08Z"
     },
     "feeds": [
       {
         "label": "Yahoo Finance",
         "status": "ok",
         "items_raw": 20,
-        "elapsed_sec": 0.3,
+        "elapsed_sec": 0.17,
         "category": "financial",
-        "last_fetched": "2026-12-30T16:22:03Z"
+        "last_fetched": "2026-12-30T22:17:09Z"
       },
       {
         "label": "Reuters",
         "status": "ok",
         "items_raw": 100,
-        "elapsed_sec": 0.54,
+        "elapsed_sec": 0.46,
         "category": "financial",
-        "last_fetched": "2026-12-30T16:22:03Z"
+        "last_fetched": "2026-12-30T22:17:09Z"
       },
       {
         "label": "Google News",
         "status": "ok",
         "items_raw": 100,
-        "elapsed_sec": 0.57,
+        "elapsed_sec": 0.61,
         "category": "aggregator",
-        "last_fetched": "2026-12-30T16:22:03Z"
+        "last_fetched": "2026-12-30T22:17:09Z"
       },
       {
         "label": "PlayStation Blog",
         "status": "ok",
         "items_raw": 10,
-        "elapsed_sec": 0.62,
+        "elapsed_sec": 0.57,
         "category": "platform",
-        "last_fetched": "2026-12-30T16:22:03Z"
+        "last_fetched": "2026-12-30T22:17:09Z"
       },
       {
         "label": "Xbox Wire",
         "status": "ok",
         "items_raw": 10,
-        "elapsed_sec": 0.24,
+        "elapsed_sec": 0.15,
         "category": "platform",
-        "last_fetched": "2026-12-30T16:22:03Z"
+        "last_fetched": "2026-12-30T22:17:09Z"
       },
       {
         "label": "IGN",
         "status": "ok",
         "items_raw": 20,
-        "elapsed_sec": 0.51,
+        "elapsed_sec": 0.06,
         "category": "gaming",
-        "last_fetched": "2026-12-30T16:22:03Z"
+        "last_fetched": "2026-12-30T22:17:09Z"
       },
       {
         "label": "GamesRadar",
         "status": "ok",
         "items_raw": 50,
-        "elapsed_sec": 0.27,
+        "elapsed_sec": 0.12,
         "category": "gaming",
-        "last_fetched": "2026-12-30T16:22:03Z"
+        "last_fetched": "2026-12-30T22:17:09Z"
       },
       {
         "label": "r/GTA6",
         "status": "empty",
         "items_raw": 0,
-        "elapsed_sec": 0.1,
+        "elapsed_sec": 0.12,
         "category": "community",
-        "last_fetched": "2026-12-30T16:22:03Z"
+        "last_fetched": "2026-12-30T22:17:09Z"
       }
     ],
     "summary": {
@@ -1792,7 +1792,7 @@
       "fresh_this_run": 0,
       "news_items": 12,
       "archive_count": 191,
-      "last_run_utc": "2026-12-30T16:22:02Z"
+      "last_run_utc": "2026-12-30T22:17:08Z"
     }
   },
   "alerts": [
