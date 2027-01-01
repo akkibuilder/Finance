@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01T12:05:23Z",
-  "updated_at_local": "01 Jan 2027, 12:05",
+  "updated_at": "2027-01-01T19:49:01Z",
+  "updated_at_local": "01 Jan 2027, 19:49",
   "stock": {
     "ticker": "TKE.DE",
     "currency": "EUR",
@@ -1642,18 +1642,18 @@
       "sentiment": "neutral"
     },
     {
-      "headline": "Take-Two Interactive (TTWO) Rises As Market Takes a Dip: Key Facts",
-      "date": "Tue, 22 Dec 2026 21:50:04 +0000",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/two-interactive-ttwo-rises-market-215004117.html?.tsrc=rss",
-      "source": "Yahoo Finance",
+      "headline": "Take-Two confirms GTA VI leak, says game development unaffected - Reuters",
+      "date": "Tue, 20 Sep 2022 07:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQN2pXXzJmNEJrZldpQkFYeEI4U3NCUGZvVkhjcVFlcVo1NV92QVhDcnhrWThqQzcybnJFQmp4cGF6bFZSb2F1V2RSVVlxaVZLN2p1RUJJMjI4XzYzRkxhcXA0LXNPUEFuQlh2a2xGMHpZZXNDQ3VZWUhiYXdYdVgwUXRaRXVJMEM4ME9uSlBhcGtHdEFTTS16bWRScnA4NE04a0JwQ3RRUExWZXpwYTVuT1Y3SDU?oc=5",
+      "source": "Reuters",
       "importance": 10,
-      "sentiment": "neutral"
+      "sentiment": "bearish"
     }
   ],
   "sentiment": {
     "fan_excitement": 8,
-    "release_confidence": 9,
-    "short_term_risk": 6,
+    "release_confidence": 8,
+    "short_term_risk": 7,
     "long_term_upside": 8
   },
   "game_metrics": {
@@ -1717,74 +1717,74 @@
       "source": "yfinance",
       "status": "error",
       "error": "Price repair (repair=True) requires scikit-learn. Install with: pip install 'yfinance[repair]'",
-      "elapsed_sec": 0.69,
+      "elapsed_sec": 0.73,
       "category": "stock",
-      "last_fetched": "2027-01-01T12:05:21Z"
+      "last_fetched": "2027-01-01T19:49:00Z"
     },
     "feeds": [
       {
         "label": "Yahoo Finance",
         "status": "ok",
         "items_raw": 19,
-        "elapsed_sec": 0.18,
+        "elapsed_sec": 0.1,
         "category": "financial",
-        "last_fetched": "2027-01-01T12:05:22Z"
+        "last_fetched": "2027-01-01T19:49:01Z"
       },
       {
         "label": "Reuters",
         "status": "ok",
         "items_raw": 100,
-        "elapsed_sec": 0.45,
+        "elapsed_sec": 0.53,
         "category": "financial",
-        "last_fetched": "2027-01-01T12:05:22Z"
+        "last_fetched": "2027-01-01T19:49:01Z"
       },
       {
         "label": "Google News",
         "status": "ok",
         "items_raw": 100,
-        "elapsed_sec": 0.56,
+        "elapsed_sec": 0.55,
         "category": "aggregator",
-        "last_fetched": "2027-01-01T12:05:22Z"
+        "last_fetched": "2027-01-01T19:49:01Z"
       },
       {
         "label": "PlayStation Blog",
         "status": "ok",
         "items_raw": 10,
-        "elapsed_sec": 1.42,
+        "elapsed_sec": 0.37,
         "category": "platform",
-        "last_fetched": "2027-01-01T12:05:22Z"
+        "last_fetched": "2027-01-01T19:49:01Z"
       },
       {
         "label": "Xbox Wire",
         "status": "ok",
         "items_raw": 10,
-        "elapsed_sec": 0.27,
+        "elapsed_sec": 0.17,
         "category": "platform",
-        "last_fetched": "2027-01-01T12:05:22Z"
+        "last_fetched": "2027-01-01T19:49:01Z"
       },
       {
         "label": "IGN",
         "status": "ok",
         "items_raw": 20,
-        "elapsed_sec": 0.1,
+        "elapsed_sec": 0.47,
         "category": "gaming",
-        "last_fetched": "2027-01-01T12:05:22Z"
+        "last_fetched": "2027-01-01T19:49:01Z"
       },
       {
         "label": "GamesRadar",
         "status": "ok",
         "items_raw": 50,
-        "elapsed_sec": 0.1,
+        "elapsed_sec": 0.13,
         "category": "gaming",
-        "last_fetched": "2027-01-01T12:05:22Z"
+        "last_fetched": "2027-01-01T19:49:01Z"
       },
       {
         "label": "r/GTA6",
         "status": "empty",
         "items_raw": 0,
-        "elapsed_sec": 0.06,
+        "elapsed_sec": 0.11,
         "category": "community",
-        "last_fetched": "2027-01-01T12:05:22Z"
+        "last_fetched": "2027-01-01T19:49:01Z"
       }
     ],
     "summary": {
@@ -1792,7 +1792,7 @@
       "fresh_this_run": 0,
       "news_items": 12,
       "archive_count": 193,
-      "last_run_utc": "2027-01-01T12:05:21Z"
+      "last_run_utc": "2027-01-01T19:49:00Z"
     }
   },
   "alerts": [
